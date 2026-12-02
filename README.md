@@ -43,9 +43,9 @@ agroacopio/
 | ----------------------- | ------------- | ---------------------------------- |
 | Windows 10/11 (o Linux) | —             | Probado en Windows                 |
 | PocketBase              | `0.41.1`      | Descargar el binario oficial       |
-| Flutter                 | `3.47.5 `     |
+| Flutter                 | `3.47.5 `     |                                    |
 | Node.js                 | 18 o superior | Solo para las pruebas del servidor |
-
+|aplication id            |`com.agroacopio.agroacopio_productores`             |                                    |
 ---
 
 ## Cómo levantar el proyecto desde cero
@@ -158,7 +158,7 @@ En **todas las opciones**:
 - Desde el navegador del teléfono, abre `http://IP_DE_LA_LAPTOP:8090/api/health`. Debe mostrar `"code": 200`. Si no responde, el problema es de red o de firewall, no de la app.
 - En la app, en la pantalla de ingreso, toca el icono de engranaje y escribe `http://IP_DE_LA_LAPTOP:8090`. En el emulador de Android, la URL es `http://10.0.2.2:8090`.
 
-### Paso 6. Entrar y revisar
+### Paso 7. Entrar y revisar
 
 1. En la app, ingresa con el código **`PRD-0003`** (productor Luis Herrera, con lotes de prueba).
 2. Revisa las pestañas: **Lotes** (filtros, anunciar, cancelar un anuncio en estado _anunciado_), **Cuenta** (saldo, pagos y su detalle) y **Precios** (precio base por kilo y precios por calidad A, B y C).
