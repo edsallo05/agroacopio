@@ -1,0 +1,15 @@
+# ---- backend (PocketBase) ----
+# El binario de PocketBase no se sube: se descarga por separado (ver README).
+pocketbase
+pocketbase.exe
+
+# Archivos temporales de PocketBase.
+# pb_data/ SÍ se versiona: contiene los datos de prueba cargados.
+pb_data/logs/
+pb_data/backups/
+
+# Dependencias de las pruebas (si se instalan)
+node_modules/
+
+*.zip
+*.log

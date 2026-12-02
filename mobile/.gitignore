@@ -1,0 +1,25 @@
+# ---- mobile (Flutter / Android) ----
+# Dependencias y archivos de compilación: no se suben.
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Configuración local de cada máquina (rutas del SDK, claves de firma)
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Artefactos de compilación
+*.apk
+*.aab
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Nota: app_database.g.dart (Drift) sí se sube para que el proyecto compile
+# después de clonar. Se regenera con build_runner si cambia app_database.dart.
